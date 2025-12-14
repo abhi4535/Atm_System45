@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 "# ATM_SYSTEM_45"
 
 # Designing an ATM System
@@ -20,3 +21,6 @@
 5. The **CashDispenser** class represents the ATM's cash dispenser and handles the dispensing of cash. It uses synchronization to ensure thread safety when dispensing cash.
 6. The **ATM** class serves as the main interface for ATM operations. It interacts with the BankingService and CashDispenser to perform user authentication, balance inquiry, cash withdrawal, and cash deposit.
 7. The **ATMDriver** class demonstrates the usage of the ATM system by creating sample accounts and performing ATM operations.
+=======
+"# Atm_System45" 
+>>>>>>> 19f78228790ff62599c6bda64d7b7373ba42917a
